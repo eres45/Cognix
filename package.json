@@ -1,0 +1,85 @@
+{
+  "name": "cognix",
+  "version": "1.0.0",
+  "description": "AI-Powered Web Accessibility Revolution - Chrome Extension using Built-in AI APIs",
+  "main": "background.js",
+  "scripts": {
+    "build": "echo 'No build process needed for Chrome extension'",
+    "test": "echo 'Manual testing required for Chrome extension'",
+    "lint": "eslint *.js",
+    "format": "prettier --write *.js *.css *.html"
+  },
+  "keywords": [
+    "accessibility",
+    "ai",
+    "chrome-extension",
+    "web-accessibility",
+    "disability",
+    "inclusive-design",
+    "google-chrome-ai",
+    "hackathon",
+    "neural-navigator"
+  ],
+  "author": {
+    "name": "Neural Navigator Team",
+    "email": "team@neuralnavigator.com",
+    "url": "https://neuralnavigator.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/neural-navigator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/neural-navigator/issues"
+  },
+  "homepage": "https://github.com/yourusername/neural-navigator#readme",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "chrome": {
+    "minimum_version": "118"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "aiLanguageModelOriginTrial"
+  ],
+  "apis_used": [
+    "chrome.ai.languageModel",
+    "chrome.ai.summarizer", 
+    "chrome.ai.writer",
+    "chrome.ai.rewriter",
+    "chrome.ai.translator",
+    "chrome.ai.proofreader"
+  ],
+  "hackathon": {
+    "event": "Google Chrome Built-in AI Challenge 2025",
+    "category": "Most Helpful",
+    "prize_target": "$14,000",
+    "submission_date": "2025-11-01",
+    "team_size": 1
+  },
+  "accessibility": {
+    "wcag_compliance": "AA",
+    "standards": ["WCAG 2.1", "Section 508", "ADA", "EN 301 549"],
+    "target_users": [
+      "visual_impairments",
+      "cognitive_disabilities", 
+      "motor_impairments",
+      "hearing_impairments",
+      "elderly_users"
+    ]
+  },
+  "impact": {
+    "target_population": "1.3 billion people with disabilities",
+    "market_size": "$13 billion accessibility compliance market",
+    "supported_languages": ["en"],
+    "global_reach": true
+  }
+}
